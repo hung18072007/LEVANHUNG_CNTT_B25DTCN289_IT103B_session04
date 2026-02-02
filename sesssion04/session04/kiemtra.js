@@ -17,7 +17,7 @@ let fizz = 0;
 let buzz = 0;
 let fizzBuzz = 0;
 let tong = 0;
-for(let i = 1; i< 50 ; i++){
+for(let i = 1; i<= 50 ; i++){
     console.log("i = ",i);
     if (i % 3 === 0 ) {
         console.log("Fizz");
@@ -34,4 +34,5 @@ for(let i = 1; i< 50 ; i++){
     tong = tong +fizz;
 }
 console.log("Tổng tất cả các số fizz là",tong);
+
 
